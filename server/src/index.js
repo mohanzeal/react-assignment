@@ -19,7 +19,9 @@ const port = Number(process.env.PORT || 4000)
 const uploadsDirectory = resolve(__dirname, '../uploads')
 
 app.disable('x-powered-by')
-const clientOrigin = process.env.CLIENT_ORIGIN || '*'
+// const clientOrigin = process.env.CLIENT_ORIGIN || '*'
+const clientOrigin =  '*'
+
 app.use(cors({ origin: clientOrigin }))
 app.use(express.json({ limit: '1mb' }))
 
